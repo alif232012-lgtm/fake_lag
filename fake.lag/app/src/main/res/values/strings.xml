@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PingRem</string>
+    <string name="app_subtitle">Network Latency &amp; Packet Hold Simulator</string>
+    <string name="status_normal">NORMAL</string>
+    <string name="status_pause">PAUSE</string>
+    <string name="symbol_play">â–¶</string>
+    <string name="symbol_pause">â¸</string>
+</resources>
